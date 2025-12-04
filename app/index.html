@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr Joy - Disaster Relief</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="logo-container">
+                <img src="assets/dr_joy.png" alt="Dr Joy Avatar" class="dr-joy-avatar">
+                <h1>Dr Joy</h1>
+            </div>
+            <p class="tagline">Here for you.</p>
+        </header>
+
+        <!-- Main Content Area -->
+        <main id="main-content">
+            <!-- Views will be injected here by JavaScript -->
+        </main>
+
+        <!-- Footer / Navigation -->
+        <nav class="bottom-nav">
+            <button class="nav-btn" data-target="home">Home</button>
+            <button class="nav-btn" data-target="module2">Local Aid</button>
+            <button class="nav-btn" data-target="module3">Family</button>
+            <button class="nav-btn emergency-btn" onclick="window.location.href='tel:112'">SOS</button>
+        </nav>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
