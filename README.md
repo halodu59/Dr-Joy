@@ -1,13 +1,11 @@
 # Dr Joy – Disaster Relief Companion
 
-**Dr Joy** is a compassionate, web-based companion designed to provide immediate psychological first aid and local resources to survivors of natural disasters in the Caribbean.
-
-![Dr Joy App Screenshot](https://via.placeholder.com/800x400?text=Dr+Joy+App+Preview)
+**Dr Joy** is a compassionate, web-based companion designed to provide immediate psychological first aid and local resources to survivors of natural disasters.
 
 ## 🌟 Features
 
-*   **Immediate Emotional Support**: Guided breathing (Panic), grounding techniques (Shock), and journaling (Talk).
-*   **Chat Companion**: An empathic AI interface (simulated) with voice support for comforting conversation.
+*   **Immediate Emotional Support**: Guided basic breathing (Panic), grounding techniques (Shock), and journaling (Talk).
+*   **Chat Companion**: An empathic AI interface (simulated here) with voice support for comforting conversation.
 *   **Local Aid Directory**: Offline-ready emergency contacts for Martinique, Guadeloupe, Haiti, Dominican Republic, and Jamaica.
 *   **Family Guidance**: Specific advice and activities for supporting children, teenagers, adults, and the elderly.
 *   **Privacy First**: All data stays on the device. No external servers are required for core functionality.
@@ -36,5 +34,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 🙏 Acknowledgments
 
-*   Inspired by the need for accessible mental health support during crises.
+*   "Dr Joy" was created in 2023 by Matthieu Vanhille to help people fight depression.
+*   Adapatation of the tool inspired by the need for accessible mental health support during crises.
 *   "Dr Joy" character designed to be a friendly, non-judgmental presence.
